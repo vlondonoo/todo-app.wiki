@@ -1,13 +1,10 @@
-Home
+### Todo-app
 
-Credits
-
-Getting Started
-
-How it works
-
-How to execute
-
-Generated product
+* Home
+* Credits
+* Getting Started
+* How it works
+* How to execute
+* Generated product
 
 
