@@ -1,6 +1,6 @@
 ### Todo-app
 
-* [Home](https://github.com/vlondonoo/todo-app/wiki)
+* **[Home](https://github.com/vlondonoo/todo-app/wiki)**
 * [Credits](https://github.com/vlondonoo/todo-app/wiki/Credits)
 * [Getting started](https://github.com/vlondonoo/todo-app/wiki/Getting-Started)
 * [How it works](https://github.com/vlondonoo/todo-app/wiki/How-it-works)
