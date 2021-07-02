@@ -37,7 +37,8 @@ backendURL should point to the VariaMosComponentManagement application.
 # Import the Project-to-do-list.json
 the Project-to-do-list.json includes the diagrams about the variability and how they are going to fragmented by components models 
 
-![image](https://user-images.githubusercontent.com/31322102/123577292-2d9a7f00-d799-11eb-83fd-198dd0f5f202.png)
+![recordedupload](https://user-images.githubusercontent.com/31322102/124216156-289c3f00-dabb-11eb-96c1-1a6f5f7a9d79.gif)
+
 
 # Fragment code by components in variaMos
 
