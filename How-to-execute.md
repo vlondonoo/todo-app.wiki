@@ -39,26 +39,6 @@ the Project-to-do-list.json includes the diagrams about the variability and how 
 
 ![recordedupload](https://user-images.githubusercontent.com/31322102/124216156-289c3f00-dabb-11eb-96c1-1a6f5f7a9d79.gif)
 
-
-# Fragment code by components in variaMos
-
-At this point, go to variaMos url and divide the code in components in the tab components model
-
-![image](https://user-images.githubusercontent.com/31322102/123577423-69cddf80-d799-11eb-9c4a-be126d767466.png)
-
-# Fragment the code base using fragOp approach
-These are the files that we included in this project, and the folder represent each of the component into the model of variaMos struture, each component includes the following files whic represent the changes base on the system variabilities, which for this system are add and save images, and orderByTitle.
-
-![image](https://user-images.githubusercontent.com/31322102/123577775-15772f80-d79a-11eb-82ab-e3769a4afff3.png)
-
-![image](https://user-images.githubusercontent.com/31322102/123578218-f3ca7800-d79a-11eb-91aa-e199626b3ef3.png)
-
-![image](https://user-images.githubusercontent.com/31322102/123578264-0e045600-d79b-11eb-870f-6fe6ed22d92b.png)
-
-![image](https://user-images.githubusercontent.com/31322102/123578313-270d0700-d79b-11eb-8aac-19c5e5c17834.png)
-
-![image](https://user-images.githubusercontent.com/31322102/123578348-4146e500-d79b-11eb-80b6-c8f050279578.png)
-
 # Compress files
 They need to be compressed in order to execute the derivation to get the project base on the variability selected in the Feature model
 
