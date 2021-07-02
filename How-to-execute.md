@@ -17,6 +17,23 @@ Go to VariaMos installed project folder then
 
 Another way to check and run the variamos project is by visiting the website here: www.variamos.tk
 
+# Custom configuration
+Go to VariaMos config, and in the Custom Config field, place the next information:
+
+<pre>
+{
+  "component": {
+	"backendURL": "http://localhost:8081/",
+	"backendPoolFolder": "component_pool",
+	"backendDerivationFolder": "component_derived"
+  }
+}
+</pre>
+
+![recorded2](https://user-images.githubusercontent.com/31322102/124213946-102a2580-dab7-11eb-8d1d-721321808cfb.gif)
+
+backendURL should point to the VariaMosComponentManagement application.
+
 # Import the Project-to-do-list.json
 the Project-to-do-list.json includes the diagrams about the variability and how they are going to fragmented by components models 
 
