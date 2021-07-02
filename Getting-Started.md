@@ -13,7 +13,7 @@ Download https://git-scm.com/book/en/v2/Getting-Started-Installing-Git, and inst
 
 ### 3. Variamos
 Install Variamos project, following the instruction on the readme file
-https://github.com/vlondonoo/VariaMos/tree/development
+https://github.com/vlondonoo/VariaMos/tree/main
 
 ### 4. Variamos plugin
 Install the external plugin of Variamos call VariaMosComponentManagement following the instruction on the readme file
