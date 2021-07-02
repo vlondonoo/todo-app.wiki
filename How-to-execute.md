@@ -15,7 +15,7 @@ Go to VariaMos installed project folder then
 
 ![image](https://user-images.githubusercontent.com/31322102/123575830-db0c9300-d797-11eb-8aa1-7cfb87f27588.png)
 
-Another way to check and run the variamos is by visiting the website here: www.variamos.tk
+Another way to check and run the variamos project is by visiting the website here: www.variamos.tk
 
 # Import the Project-to-do-list.json
 the Project-to-do-list.json includes the diagrams about the variability and how they are going to fragmented by components models 
