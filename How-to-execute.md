@@ -43,9 +43,13 @@ the Project-to-do-list.json includes the diagrams about the variability and how 
 
  backendURL should point to the VariaMosComponentManagement application.
 
-Go to Component model and then test the component management backend
+Go to the Component model and then test the component management backend
 
+![checkBackend](https://user-images.githubusercontent.com/31322102/124389711-fdc60c80-dcad-11eb-997d-f6eb9c07b375.gif)
 
+# Save the model
+Go to the feature model and select or unselect the components that are needed for the new product 
+![selectProduct](https://user-images.githubusercontent.com/31322102/124390542-bccff700-dcb1-11eb-8837-55b75f5f802d.gif)
 
 
 # Upload the components
@@ -58,6 +62,7 @@ Go to Component model and then test the component management backend
 
 # Selected model
  Go to the feature model tab and select the components needed for the product
+
 ![image](https://user-images.githubusercontent.com/31322102/123579292-3e4cf400-d79d-11eb-8dbf-4137032b7868.png)
 
 There are some components that are mandatory because represent the base for the products
