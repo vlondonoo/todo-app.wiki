@@ -32,12 +32,20 @@ Go to VariaMos config, and in the Custom Config field, place the next informatio
 
 ![recorded2](https://user-images.githubusercontent.com/31322102/124213946-102a2580-dab7-11eb-8d1d-721321808cfb.gif)
 
-backendURL should point to the VariaMosComponentManagement application.
+
 
 # Import the Project-to-do-list.json
 the Project-to-do-list.json includes the diagrams about the variability and how they are going to fragmented by components models 
 
 ![recordedupload](https://user-images.githubusercontent.com/31322102/124216156-289c3f00-dabb-11eb-96c1-1a6f5f7a9d79.gif)
+
+ # Check backend connection
+
+ backendURL should point to the VariaMosComponentManagement application.
+
+Go to Component model and then test the component management backend
+
+
 
 
 # Upload the components
