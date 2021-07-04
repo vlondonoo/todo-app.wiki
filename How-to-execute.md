@@ -39,8 +39,6 @@ the Project-to-do-list.json includes the diagrams about the variability and how 
 
 ![recordedupload](https://user-images.githubusercontent.com/31322102/124216156-289c3f00-dabb-11eb-96c1-1a6f5f7a9d79.gif)
 
-# Compress files
-They need to be compressed in order to execute the derivation to get the project base on the variability selected in the Feature model
 
 # Upload the components
 - Go to the components model tab
