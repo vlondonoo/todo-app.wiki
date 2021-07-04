@@ -55,6 +55,23 @@ Go to the feature model and select or unselect the components that are needed fo
 
 In the https://github.com/vlondonoo/todo-app/tree/main/components download de components.zip which has all the components of the project, and this is going to be used to generate the product.
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 # Upload the components
 - Go to the components model tab
 - then to the derivation tab
