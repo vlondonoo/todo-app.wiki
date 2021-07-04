@@ -48,12 +48,13 @@ Go to the Component model and then test the component management backend
 ![checkBackend](https://user-images.githubusercontent.com/31322102/124389711-fdc60c80-dcad-11eb-997d-f6eb9c07b375.gif)
 
 # Save the model
-Go to the feature model and select or unselect the components that are needed for the new product 
+Go to the feature model and select or unselect the components that are needed for the new product, there are some components that are mandatory because represent the base for the products which are BasicStruture and To-do.
+
 ![selectProduct](https://user-images.githubusercontent.com/31322102/124390542-bccff700-dcb1-11eb-8837-55b75f5f802d.gif)
 
 # Download components
 
-In the https://github.com/vlondonoo/todo-app/tree/main/components download de components.zip which has all the components of the project, and this is going to be used to generate the product.
+In the https://github.com/vlondonoo/todo-app/blob/main/components/components.zip download de components.zip which has all the components of the project, and this is going to be used to generate the product.
 
 # Upload the components
 - Go to the components model tab
@@ -61,18 +62,11 @@ In the https://github.com/vlondonoo/todo-app/tree/main/components download de co
 - Select Upload component pool option, there should be uploaded the compressed folder
 - Code verification, going to show file code select one of the components, there should appear the fragmented code 
 
-![image](https://user-images.githubusercontent.com/31322102/123579030-abac5500-d79c-11eb-8a84-a4a7a1679fe7.png)
-
-# Selected model
- Go to the feature model tab and select the components needed for the product
-
-![image](https://user-images.githubusercontent.com/31322102/123579292-3e4cf400-d79d-11eb-8dbf-4137032b7868.png)
-
-There are some components that are mandatory because represent the base for the products
+![uploadComponents](https://user-images.githubusercontent.com/31322102/124391150-d0c92800-dcb4-11eb-8cd8-379beb3ffba4.gif)
 
 # Execute derivation, clean comments, and get the product
 
-These options are available in the derivation tab, they allow to get the product with components selected
+These options are available in the derivation tab, they allow to get the product with the components selected
 
 ![image](https://user-images.githubusercontent.com/31322102/123579560-bfa48680-d79d-11eb-80c4-26dc3876e8bf.png)
 
