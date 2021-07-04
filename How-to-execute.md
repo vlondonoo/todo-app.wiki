@@ -51,10 +51,13 @@ Go to the Component model and then test the component management backend
 Go to the feature model and select or unselect the components that are needed for the new product 
 ![selectProduct](https://user-images.githubusercontent.com/31322102/124390542-bccff700-dcb1-11eb-8837-55b75f5f802d.gif)
 
+# Download components
+
+In the https://github.com/vlondonoo/todo-app/tree/main/components download de components.zip which has all the components of the project, and this is going to be used to generate the product.
 
 # Upload the components
 - Go to the components model tab
-- go to the derivation tab
+- then to the derivation tab
 - select Upload component pool, there should be uploaded the compressed folder
 - Code verification, going to show file code select one of the components, there should appear the fragmented code 
 
