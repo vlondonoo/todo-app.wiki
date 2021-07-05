@@ -87,5 +87,3 @@ The last part to generate the product is executing the obtain the product option
 
 Then when it is up and running like in the image below, visit the URL **locahost:3000** or the IP where is located, there it should be running the product generated.
 
-The following image is about the four different features that the project has.
-
