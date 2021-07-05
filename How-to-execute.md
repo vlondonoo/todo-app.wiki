@@ -73,6 +73,7 @@ The option to clean the code is to delete the comments which do not allow the pr
 The last part to generate the product is executing the obtain the product option, There is going to be downloaded the product to work on
 
  
+![product2](https://user-images.githubusercontent.com/31322102/124483053-8a84cf00-dd6f-11eb-8ed4-5cf40832e48d.gif)
 
 # Run the product
 
