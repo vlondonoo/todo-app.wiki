@@ -28,13 +28,13 @@ https://github.com/vlondonoo/todo-app/blob/main/Project-to-do-list.json
 The file can be download from [here](https://drive.google.com/file/d/1_AfozVqXet7GR9VVlOHWRbEiAGcazCzx/view?usp=sharing) as well
 
 ### 4. Visual Studio Code
-Download and install Visual Studio Code (Select your current O.S): https://code.visualstudio.com/download.
+Download and install Visual Studio Code _Select your current O.S_ : (info [here](https://code.visualstudio.com/download.)) 
 
 ### 5. Git
-Download https://git-scm.com/book/en/v2/Getting-Started-Installing-Git, and install it
+Download and install git from the official website (info [here](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git))
 
 ### 6. MySQL
-Install MySQL following the instructions on the official website https://dev.mysql.com/doc/mysql-installation-excerpt/5.7/en/
+Install MySQL following the instructions on the official website - _Select your current O.S_ ( info [here](https://dev.mysql.com/doc/mysql-installation-excerpt/5.7/en/))
 
 ### 6. Docker 
-Install Docker with the official website (info [here](https://docs.docker.com/get-docker/)).
+Install Docker on the official website (info [here](https://docs.docker.com/get-docker/)).
