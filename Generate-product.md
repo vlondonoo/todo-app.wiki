@@ -18,7 +18,7 @@ The next items are available in the derivation tab, they allow to get the produc
 1. Go to _Derivation_ section
 2. Select _Verify Derivation_ option
 3. Select _next_ button
-4. Customize the constants file, depending on the local MySQL credential
+4. Customize the constants file, depending on the local MySQL credentials
 5. Confirm the action
 
 # Obtain product
