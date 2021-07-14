@@ -5,6 +5,7 @@
 * Visual Studio Code
 * Git
 * MySQL
+* Docker
 
 # Installation
 
@@ -34,3 +35,6 @@ Download https://git-scm.com/book/en/v2/Getting-Started-Installing-Git, and inst
 
 ### 6. MySQL
 Install MySQL following the instructions on the official website https://dev.mysql.com/doc/mysql-installation-excerpt/5.7/en/
+
+### 6. Docker 
+Install Docker with the official website (info [here](https://docs.docker.com/get-docker/)).
