@@ -28,7 +28,7 @@ https://github.com/vlondonoo/todo-app/blob/main/Project-to-do-list.json
 The file can be download from [here](https://drive.google.com/file/d/1_AfozVqXet7GR9VVlOHWRbEiAGcazCzx/view?usp=sharing) as well
 
 ### 4. Visual Studio Code
-Download and install Visual Studio Code _Select your current O.S_ : (info [here](https://code.visualstudio.com/download.)) 
+Download and install Visual Studio Code -  _Select your current O.S_ : (info [here](https://code.visualstudio.com/download.)) 
 
 ### 5. Git
 Download and install git from the official website (info [here](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git))
