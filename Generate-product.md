@@ -1,4 +1,8 @@
-# Execute derivation, clean comments, and get the product
+# Execute derivation
+1. Go to _Derivation_ section
+2. Select _Execute Derivation_ option 
+# Clean comments
+# Obtain the product
 
 These options are available in the derivation tab, they allow to get the product with the components selected.
 
