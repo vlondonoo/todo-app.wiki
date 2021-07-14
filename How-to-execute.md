@@ -1,21 +1,23 @@
 # Plugin execution
 
 **Run dockerfile**
-Go to VariaMosComponentManagement installed project folder and run the command to build the docker image
+
+From the terminal run the next command
  `sudo docker run -d -p 8081:8081 --name variamos-cm danielgara/variamoscomponentmanagement`
+the variaMosComponentManagment should be runnig in the port 8081 or the one you define in the docker image
 
 # Variamos execution
 Go to VariaMos installed project folder then 
 - Install the packages with `npm install` command
-- Run the project as `npm run server`
+- Run the project as `npm run server`.
 
-# Open web site
-- the variaMosComponentManagment should be runnig in the port 8081 or the one you define in the docker image
-- The variamos project should be running in the port 8080 or in the one is appering in the console when the project is being executed
+Another way to check and run the variamos project is by visiting variaMos site [here](variamos.tk)
+
+# Open website for variaMos installed local
+- The variamos project should be running in the port 8080 or in the one is appearing in the terminal when the project is being executed
 
 ![image](https://user-images.githubusercontent.com/31322102/123575830-db0c9300-d797-11eb-8aa1-7cfb87f27588.png)
 
-Another way to check and run the variamos project is by visiting the website here: www.variamos.tk
 
 # Custom configuration
 Go to VariaMos config, and in the Custom Config field, place the next information:
