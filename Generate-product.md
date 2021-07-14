@@ -12,6 +12,8 @@ The next items are available in the derivation tab, they allow to get the produc
 3 In the empty field write the file that is needed to delete the comments after derivation, in this is the package.json because this type of file doesn't allow comments and it will break the application if the comments are no deleted.
 4. Confirm the action
 
+![product2](https://user-images.githubusercontent.com/31322102/124483053-8a84cf00-dd6f-11eb-8ed4-5cf40832e48d.gif)
+
 # Verify Derivation 
 1. Go to _Derivation_ section
 2. Select _Verify Derivation_ option
@@ -25,9 +27,6 @@ This item is going to download the executed product to work on
 2. Select _Obtain Product (.zip)_ option
 3. Confirm the action
 
-
-
-![product2](https://user-images.githubusercontent.com/31322102/124483053-8a84cf00-dd6f-11eb-8ed4-5cf40832e48d.gif)
 
 ![image](https://user-images.githubusercontent.com/31322102/124483426-f109ed00-dd6f-11eb-9298-96ff97787e7c.png)
 
