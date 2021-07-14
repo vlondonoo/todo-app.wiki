@@ -8,7 +8,7 @@
 
 ![image](https://user-images.githubusercontent.com/31322102/123580565-bae0d200-d79f-11eb-95f7-048788244332.png)
 
-Then when it is up and running like in the image below, visit the URL **locahost:3000** or the IP where is located, there it should be running the product generated.
+5. Then when it is up and running like in the image below, visit the URL **locahost:3000** or the IP where is located, there it should be running the product generated.
 
 
 # Product obtained
