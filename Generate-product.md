@@ -1,7 +1,12 @@
 # Execute derivation
 1. Go to _Derivation_ section
-2. Select _Execute Derivation_ option 
+2. Select _Execute Derivation_ option
+3. Confirm the execution by clicking on the _Confirm_ button
+
 # Clean comments
+1. Go to _Derivation_ section
+2. Select _Clean comments_ option
+
 # Obtain the product
 
 These options are available in the derivation tab, they allow to get the product with the components selected.
