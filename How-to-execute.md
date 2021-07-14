@@ -23,7 +23,8 @@
 
 
 # Custom configuration
-Go to VariaMos config, and in the Custom Config field, place the next information:
+1. Go to VariaMos _config_ option
+2. In the space definition  for _Custom Config_ , paste the next information:
 
 <pre>
 {
@@ -35,12 +36,17 @@ Go to VariaMos config, and in the Custom Config field, place the next informatio
 }
 </pre>
 
+3. _Save_ the configuration then a pop-up appear saying _Config set successfully_
+
 ![recorded2](https://user-images.githubusercontent.com/31322102/124213946-102a2580-dab7-11eb-8d1d-721321808cfb.gif)
 
 
 
 # Import the Project-to-do-list.json
 the Project-to-do-list.json includes the diagrams about the variability and how they are going to fragmented by components models 
+1. Select _Projects_ section
+2. Click in _Choose File_ button
+3. Select the _to-do-list.json_ file already downloaded
 
 ![recordedupload](https://user-images.githubusercontent.com/31322102/124216156-289c3f00-dabb-11eb-96c1-1a6f5f7a9d79.gif)
 
