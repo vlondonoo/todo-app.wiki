@@ -4,7 +4,7 @@
 * **[Getting started](https://github.com/vlondonoo/todo-app/wiki/Getting-Started)**
 * **[How to execute](https://github.com/vlondonoo/todo-app/wiki/How-to-execute)**
 * **[Generated product](https://github.com/vlondonoo/todo-app/wiki/Generated-product)**
-
+* **[Run product](https://github.com/vlondonoo/todo-app/wiki/Run-product)**
 
 ### Others
 
