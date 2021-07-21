@@ -1,3 +1,4 @@
+This page helps to run the project that has being generated
 
 # Run the product
 
