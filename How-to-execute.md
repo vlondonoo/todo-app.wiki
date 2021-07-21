@@ -5,6 +5,8 @@ This section deals with how to configure the VariaMos project settings and then 
 2. Go to VariaMos _config_ option
 3. In the space definition  for _Custom Config_ , paste the next information:
 
+The backendUrl should match the URL where the VariaMosComponentManagement project is running.
+
 <pre>
 {
   "component": {
@@ -23,7 +25,7 @@ This section deals with how to configure the VariaMos project settings and then 
 
 # Import the Project-to-do-list.json
 the Project-to-do-list.json includes the diagrams about the variability and how they are going to fragmented by components models 
-1. Select _Projects_ section
+1. Select _Projects_ in left side option
 2. Click in _Choose File_ button
 3. Select the _to-do-list.json_ file already downloaded
 
