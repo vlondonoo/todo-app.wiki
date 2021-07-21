@@ -1,11 +1,7 @@
 # Requirements
-
+To run the software product line is needed to install the next tools
 * Variamos 
 * VariaMosComponentManagement
-* Visual Studio Code
-* Git
-* MySQL
-* Docker
 
 # Installation
 
