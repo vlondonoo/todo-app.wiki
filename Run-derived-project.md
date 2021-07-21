@@ -1,4 +1,18 @@
-This page helps to run the project that has being generated
+This page helps to run the project that has been generated
+
+To Start is needed  install the next tools in order to run the project
+
+### 1. Visual Studio Code or or another preference text editor
+Download and install Visual Studio Code -  _Select your current O.S_ : (info [here](https://code.visualstudio.com/download.)) 
+
+### 2. Git
+Download and install git from the official website (info [here](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git))
+
+### 3. npm
+Install MySQL following the instructions on the official website (info [here](https://docs.npmjs.com/cli/v7/commands/npm-install))
+
+### 4. MySQL
+Install MySQL following the instructions on the official website - _Select your current O.S_ ( info [here](https://dev.mysql.com/doc/mysql-installation-excerpt/5.7/en/))
 
 # Run the product
 
