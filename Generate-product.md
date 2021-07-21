@@ -30,7 +30,7 @@ In the main branch from this repository download the [_components.zip_](https://
 2. Select _Execute Derivation_ option
 3. Confirm the execution by clicking on the _Confirm_ button
 
-# Clean comments
+# Customize derivation
 1. Go to _Derivation_ section
 2. Select _Clean comments_ option
 3 In the empty field write the file that is needed to delete the comments after derivation, in this is the package.json because this type of file doesn't allow comments and it will break the application if the comments are no deleted.
