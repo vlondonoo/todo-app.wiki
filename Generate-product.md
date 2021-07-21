@@ -21,6 +21,8 @@ The next items are available in the derivation tab, they allow to get the produc
 4. Customize the constants file, depending on the local MySQL credentials
 5. Confirm the action
 
+![custom](https://user-images.githubusercontent.com/31322102/126466543-1d7cd8a8-1aab-4f61-a3d9-1e1745fbb383.gif)
+
 # Obtain product
 This item is going to download the executed product to work on
 
