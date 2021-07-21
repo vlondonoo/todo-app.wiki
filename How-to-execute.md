@@ -1,4 +1,4 @@
-This is section is about how to set VariaMos project configuration 
+This section deals with how to configure the VariaMos project settings and then build the project.
 
 # Custom configuration
 1. Open website for variaMos installed local
