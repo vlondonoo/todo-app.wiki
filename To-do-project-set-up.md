@@ -1,6 +1,7 @@
 In this section, we will learn how to set-up the to-do project, with the use of VariaMos and the VariaMosComponentManagement plugin.
 
-# To-do project set-up
+# Establishing a connection between VariaMos and the VariaMosComponentManagement plugin
+
 1. Open and run the VariaMos application over the browser.
 2. Open and run the VariaMosComponentManagement project.
 3. Go to VariaMos _config_ menu option.
@@ -18,18 +19,17 @@ The backendUrl should match the URL where the VariaMosComponentManagement projec
 }
 </pre>
 
-3. _Save_ the configuration then a pop-up appear saying _Config set successfully_
+5. _Save_ the configuration then a pop-up will appear with a message which displays _Config set successfully_
 
 ![recorded2](https://user-images.githubusercontent.com/31322102/124213946-102a2580-dab7-11eb-8d1d-721321808cfb.gif)
 
+# To-do project set-up
 
-
-# Import the Project-to-do-list.json
-
-Project-to-do-list.json file includes the SPL diagrams, used to derivate and manage the SPL products
-1. Select _Projects_ in left side option
-2. Click in _Choose File_ button
-3. Select the _to-do-list.json_ file already downloaded
+1. Download the _Project-to-do-list.json_ file which can be found in [here](https://drive.google.com/file/d/1038xJDOFC0bvo7R8VcQ9l48LwvEb6Iw1/view?usp=sharing). It can also be found [here](https://github.com/vlondonoo/todo-app/blob/main/Project-to-do-list.json).
+2. Open the VariaMos application over the browser.
+3. Select _Projects_ menu option.
+4. Over the _Import a Project_ section, click the _Choose File_ button.
+3. Import the _Project-to-do-list.json_ file which was already downloaded.
 
 ![recordedupload](https://user-images.githubusercontent.com/31322102/124216156-289c3f00-dabb-11eb-96c1-1a6f5f7a9d79.gif)
 
