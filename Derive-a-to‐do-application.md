@@ -10,21 +10,6 @@ The next items are available in the _derivation_ menu, they allow to get the pro
 3. Go to save button to keep the features selected
 ![selectProduct](https://user-images.githubusercontent.com/31322102/124390542-bccff700-dcb1-11eb-8837-55b75f5f802d.gif)
 
-# Download components
-
-In the main branch from this repository download the [_components.zip_](https://github.com/vlondonoo/todo-app/blob/main/components/components.zip) which has all the components of the project, and this is going to be used to generate the product.
-
-# Upload the components
-
-1. Go to the _componentModel_ section
-2. Go to the _Derivation_ option
-3. Select the option _Upload component pool (.zip) option_, there should be uploaded the compressed folder
-4. Select any component
-5. Select again the _Derivation_ option
-6. Select the option _Show File Code_  this is a code verification, there should appear a pop-up with the fragmented code for that component
-
-![uploadComponents](https://user-images.githubusercontent.com/31322102/124391150-d0c92800-dcb4-11eb-8cd8-379beb3ffba4.gif)
-
 # Execute derivation
 1. Go to _Derivation_ section
 2. Select _Execute Derivation_ option
