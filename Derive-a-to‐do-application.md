@@ -1,6 +1,6 @@
 In this section, we will learn how to derive a specific to-do application, by using the to-do project.
 
-The next items are available in the _derivation_ menu, they allow to get the product with the components selected
+The next items are available in the _derivation_ menu, some of them will allow us to derive specific spl applications (products). We will explain the use of these elements in this section.
 
 ![image](https://user-images.githubusercontent.com/31322102/126471635-5f0e58d8-989e-46e5-b32f-d5532a351abb.png)
 
