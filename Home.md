@@ -8,7 +8,9 @@ The todo-app project was developed with [VariaMos (an SPL tool)](https://github.
   * Create tasks with images.
   * Check and uncheck completed tasks.
 
-The to-do applications are generated depending on the selection of specific features. Following, we present the possible features to be selected (which will allow to generate different applications):
+In order to use this SPL project, we suggest you to read the next pages in the next order:
 
-![image](https://user-images.githubusercontent.com/31322102/124502311-da23c480-dd88-11eb-99b1-66250566028e.png)
-
+1. **[Requirements](https://github.com/vlondonoo/todo-app/wiki/Requirements)**
+2. **[To‐do project set‐up](https://github.com/vlondonoo/todo-app/wiki/To%E2%80%90do-project-set%E2%80%90up)**
+3. **[Derive a to‐do application](https://github.com/vlondonoo/todo-app/wiki/Derive-a-to%E2%80%90do-application)**
+4. **[Run the derived project](https://github.com/vlondonoo/todo-app/wiki/Run-the-derived-project)**
