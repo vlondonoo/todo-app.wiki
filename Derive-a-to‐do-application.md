@@ -1,4 +1,4 @@
-This page is about select the project features, and set the options in order to get the product
+In this section, we will learn how to derive a specific to-do application, by using the to-do project.
 
 The next items are available in the _derivation_ menu, they allow to get the product with the components selected
 
