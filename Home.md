@@ -1,6 +1,6 @@
 **Welcome to todo-app**
 
-* **todo-app**: is a [Software Product Line (SPL)](https://en.wikipedia.org/wiki/Software_product_line). This SPL allows to derivate different to-do web applications, depending on a custom configuration.
+* **todo-app**: is a [Software Product Line (SPL)](https://en.wikipedia.org/wiki/Software_product_line) project. This SPL allows to derivate different to-do web applications, depending on a custom configuration.
 
 The todo-app SPL was developed with [VariaMos (an SPL tool)](https://github.com/VariaMosORG/VariaMos/wiki) and using a [FragOp approach](https://www.researchgate.net/publication/328766451_Fragment-oriented_programming_A_framework_to_design_and_implement_software_product_line_domain_components) (an approach to implement SPLs). The to-do applications can have the next features:
   * Create and delete tasks.
