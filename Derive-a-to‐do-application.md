@@ -5,9 +5,12 @@ The next items are available in the _derivation_ menu, some of them will allow u
 ![image](https://user-images.githubusercontent.com/31322102/126471635-5f0e58d8-989e-46e5-b32f-d5532a351abb.png)
 
 # Product configuration
-1. Go to the _FeatureModel_ section
-2. Select or unselect the components that are needed for the new product, there are some components that are mandatory because represent the base for the products which are BasicStruture and To-do.
-3. Go to save button to keep the features selected
+1. Open the VariaMos application over the browser.
+2. Select _Projects_ menu option.
+3. Select the _to-do_ project.
+4. Go to the _FeatureModel_ section.
+5. Select or unselect the features that are needed for the new product, there are some components that are mandatory because represent the base for the products which are BasicStruture and To-do. In this example, we will select all the features, which means, we will derive a complete to-do application.
+6. Click the _save_ button (the first one in the buttons area) to save the selected features.
 ![selectProduct](https://user-images.githubusercontent.com/31322102/124390542-bccff700-dcb1-11eb-8837-55b75f5f802d.gif)
 
 # Execute derivation
