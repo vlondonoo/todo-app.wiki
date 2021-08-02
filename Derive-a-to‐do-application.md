@@ -29,22 +29,25 @@ The next items are available in the _derivation_ menu, some of them will allow u
 
 ![product2](https://user-images.githubusercontent.com/31322102/124483053-8a84cf00-dd6f-11eb-8ed4-5cf40832e48d.gif)
 
-# Verify Derivation 
-1. Go to _Derivation_ section
-2. Select _Verify Derivation_ option
-3. Select _next_ button
-4. Customize the constants file, depending on the local MySQL credentials
-5. Confirm the action
+# Customize derivation 
+1. Go to the _ComponentModel_ tab.
+2. Go to _Derivation_ grey menu.
+3. Select the _Customize Derivation_ option.
+5. Select _next_ button.
+6. Customize the constants file, depending on the local MySQL credentials. Here you should place an user and password of your mysql database, which will be required to run the derived application. This is explained in the this page.
+7. Confirm the action
 
 ![custom](https://user-images.githubusercontent.com/31322102/126466543-1d7cd8a8-1aab-4f61-a3d9-1e1745fbb383.gif)
 
-# Obtain product
+# Obtain the derived product
 This item is going to download the executed product to work on
 
-1. Go to _Derivation_ section
-2. Select _Obtain Product (.zip)_ option
-3. Confirm the action
+1. Go to the _ComponentModel_ tab.
+2. Go to _Derivation_ grey menu.
+3. Select the _Obtain Product (.zip)_ option.
+4. Confirm the action.
 
+Here you will get the derived application code. This is an assembled code which includes the functionalities related with the selected features for this specific product.
 
 ![image](https://user-images.githubusercontent.com/31322102/124483426-f109ed00-dd6f-11eb-9298-96ff97787e7c.png)
 
