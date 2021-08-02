@@ -10,19 +10,22 @@ The next items are available in the _derivation_ menu, some of them will allow u
 3. Select the _to-do_ project.
 4. Go to the _FeatureModel_ section.
 5. Select or unselect the features that are needed for the new product, there are some components that are mandatory because represent the base for the products which are BasicStruture and To-do. In this example, we will select all the features without including the OrderByTitle feature, which means, we will derive a to-do application that includes everything, but none the OrderByTitle functionality (which allows to order the tasks by title).
-6. Click the _save_ button (the first one in the buttons area) to save the selected features.
+6. Click the _save all models_ button (the first one in the buttons area) to save the selected features.
+
 ![selectProduct](https://user-images.githubusercontent.com/31322102/124390542-bccff700-dcb1-11eb-8837-55b75f5f802d.gif)
 
 # Execute derivation
-1. Go to _Derivation_ section
-2. Select _Execute Derivation_ option
-3. Confirm the execution by clicking on the _Confirm_ button
+1. Go to the _ComponentModel_ tab.
+2. Go to _Derivation_ grey menu.
+3. Select the _Execute Derivation_ option.
+4. Confirm the execution by clicking on the _Confirm_ button.
 
-# Customize derivation
-1. Go to _Derivation_ section
-2. Select _Clean comments_ option
-3 In the empty field write the file that is needed to delete the comments after derivation, in this is the package.json because this type of file doesn't allow comments and it will break the application if the comments are no deleted.
-4. Confirm the action
+# Clean derivation
+1. Go to the _ComponentModel_ tab.
+2. Go to _Derivation_ grey menu.
+3. Select the _Clean comments_ option.
+4. In the empty field, you should write the name of a file that is needed be cleaned (to delete some comments that VariaMos and FragOP include in the product derivation process). In this case, you should type _package.json_ because this type of file doesn't allow comments. And if you keep those comments, the application won't execute and run.
+5. Confirm the action
 
 ![product2](https://user-images.githubusercontent.com/31322102/124483053-8a84cf00-dd6f-11eb-8ed4-5cf40832e48d.gif)
 
