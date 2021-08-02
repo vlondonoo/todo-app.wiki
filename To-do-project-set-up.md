@@ -1,9 +1,10 @@
-This section deals with how to configure the VariaMos project settings and then build the project.
+In this section, we will learn how to set-up the to-do project, with the use of VariaMos and the VariaMosComponentManagement plugin.
 
-# Custom configuration
-1. Open website for variaMos installed local
-2. Go to VariaMos _config_ option
-3. In the space definition  for _Custom Config_ , paste the next information:
+# To-do project set-up
+1. Open and run the VariaMos application over the browser.
+2. Open and run the VariaMosComponentManagement project.
+3. Go to VariaMos _config_ menu option.
+4. Look for the _Custom Config_ textarea, and paste the next information:
 
 The backendUrl should match the URL where the VariaMosComponentManagement project is running.
 
