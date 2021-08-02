@@ -1,5 +1,5 @@
 # Requirements
-To run the software product line is needed to install the next tools
+To execute and use the to-do project, you need to install the next tools:
 * Variamos 
 * VariaMosComponentManagement
 
