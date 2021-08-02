@@ -48,12 +48,11 @@ The backendUrl should match the URL where the VariaMosComponentManagement projec
 2. Open the VariaMos application over the browser.
 3. Select _Projects_ menu option.
 4. Select the _to-do_ project.
-1. Go to the _ComponentModel_ section.
-2. Go to the _Derivation_ grey menu and click it.
-3. Select the _Upload Component Pool (.zip)_ option, then, upload the previously downloaded components.zip file.
-4. Select any component
-5. Select again the _Derivation_ option
-6. Select the option _Show File Code_  this is a code verification, there should appear a pop-up with the fragmented code for that component
+5. Go to the _ComponentModel_ section.
+6. Go to the _Derivation_ grey menu and click it.
+7. Select the _Upload Component Pool (.zip)_ option, then, upload the previously downloaded components.zip file.
+
+If you want, you can check if the components were properly uploaded, by checking the next gif (which uses another derivation option).
 
 ![uploadComponents](https://user-images.githubusercontent.com/31322102/124391150-d0c92800-dcb4-11eb-8cd8-379beb3ffba4.gif)
 
