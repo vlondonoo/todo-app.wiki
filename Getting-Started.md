@@ -12,9 +12,9 @@ After the installation, run the VariaMos and it should look like this:
 
 ![image](https://user-images.githubusercontent.com/31322102/125554159-08ffa12f-bd86-4ceb-8217-7437fa4164b8.png)
 
-### 2. Variamos plugin
-Install the external plugin of Variamos call VariaMosComponentManagement following the instruction on the readme file
-https://github.com/VariaMosORG/VariaMosComponentManagement.
+### 2. VariaMosComponentManagement plugin
+Install the external plugin of VariaMos called **VariaMosComponentManagement**, by following the instruction on the readme file of the next link
+https://github.com/VariaMosORG/VariaMosComponentManagement. This is a tool, which will allow to assemble the to-do project components, and also to derivate applications (SPL products).
 
 ### 3. Download Project-to-do-list.json
 This json is going to be used to model the variability system example
