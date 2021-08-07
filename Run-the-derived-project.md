@@ -25,8 +25,11 @@ Install MySQL following the instructions on the official website - _Select your 
 6. Create the database
 To be created can go to official documentation or visiting this page [mysql-create-database](https://www.mysqltutorial.org/mysql-create-database/).
 
-7. After creating the database, configure the constants.js file from the root of the project (placed in component_derived/constants.js) with the credentials and the database_name.
+7. After creating the database, configure the constants.js file from the root of the project (placed in component_derived/constants.js) with the credentials and the database_name. For this case, the database name was created with the name **todo_express** as we see in the image below
+
 ![image](https://user-images.githubusercontent.com/31322102/128613500-ac3474e6-1bd1-490c-876b-3101cfdc8dfd.png)
+
+8. Save the configuration.
 
 
 # Product functionalities
@@ -47,7 +50,7 @@ Shows the authors of the project
 
 ### 3. Todos
 
-Allows to create, delete update and update the tasks
+Allows to create, delete redo and update the tasks
 
 ![image](https://user-images.githubusercontent.com/31322102/123581382-69d1dd80-d7a1-11eb-8466-bcb07efd8e6a.png)
 
