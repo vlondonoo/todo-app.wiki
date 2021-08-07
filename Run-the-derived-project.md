@@ -1,6 +1,6 @@
-This page allow us to run the project that has been generated and use all the functionalities that were selected for the product
+This page allows us to run the project that has been generated and use all the functionalities that were selected for the product
 
-To Start is needed  install the next tools in order to run the project
+To Start is needed  install the next tools to run the project
 
 ### 1. Visual Studio Code or another preference text editor
 Download and install Visual Studio Code -  _Select your current O.S_ : (info [here](https://code.visualstudio.com/download.)) 
@@ -20,13 +20,18 @@ Install MySQL following the instructions on the official website - _Select your 
 
 ![image](https://user-images.githubusercontent.com/31322102/123580565-bae0d200-d79f-11eb-95f7-048788244332.png)
 
-5. Then when it is up and running like in the image above, visit the URL **locahost:3000** or the IP where is running the server, which contains the application generated running. 
+5. When it is up and running like in the image above, visit the URL **localhost:3000** or the IP where is running the server, which contains the application generated running.
+
+6. Create the database
+To be created can go to official documentation or visiting this page [mysql-create-database](https://www.mysqltutorial.org/mysql-create-database/).
+
+7. after creating the database, configure the constants.js file with the credentials and the database_name this is 
 
 
 # Product functionalities
-The product  
+The product functionalities are all the features that were selected or needed to generate this product  
 
-The project in general three different pages
+The project in general has three different pages
 
 ### 1.  Home
 Which describes what is the app
