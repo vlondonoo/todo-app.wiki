@@ -12,7 +12,7 @@ The next items are available in the _derivation_ menu, some of them will allow u
 5. Select or unselect the features that are needed for the new product, there are some components that are mandatory because represent the base for the products which are BasicStruture and To-do. In this example, we will select all the features without including the OrderByTitle feature, which means, we will derive a to-do application that includes everything, but none the OrderByTitle functionality (which allows to order the tasks by title).
 6. Click the _save all models_ button (the first one in the buttons area) to save the selected features.
 
-![selectProduct](https://user-images.githubusercontent.com/31322102/124390542-bccff700-dcb1-11eb-8837-55b75f5f802d.gif)
+![save-model](https://user-images.githubusercontent.com/31322102/128612233-d57b43b2-e98d-4420-863e-11b300b35efe.gif)
 
 # Execute derivation
 1. Go to the _ComponentModel_ tab.
