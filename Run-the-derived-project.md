@@ -1,33 +1,30 @@
-This page helps to run the project that has been generated
+This page allow us to run the project that has been generated and use all the functionalities that were selected for the product
 
 To Start is needed  install the next tools in order to run the project
 
-### 1. Visual Studio Code or or another preference text editor
+### 1. Visual Studio Code or another preference text editor
 Download and install Visual Studio Code -  _Select your current O.S_ : (info [here](https://code.visualstudio.com/download.)) 
 
-### 2. Git
-Download and install git from the official website (info [here](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git))
+### 2. npm
+Install npm following the instructions from the official npm website (info [here](https://docs.npmjs.com/downloading-and-installing-node-js-and-npm))
 
-### 3. npm
-Install MySQL following the instructions on the official website (info [here](https://docs.npmjs.com/cli/v7/commands/npm-install))
-
-### 4. MySQL
+### 3. MySQL
 Install MySQL following the instructions on the official website - _Select your current O.S_ ( info [here](https://dev.mysql.com/doc/mysql-installation-excerpt/5.7/en/))
 
 # Run the product
 
-1. Unzip the downloaded folder
-2. In the terminal place into new product generated(unzipped folder)
+1. Unzip the downloaded product folder that was generated in the last section [Derivate a to-do application](https://github.com/vlondonoo/todo-app/wiki/Derive-a-to%E2%80%90do-application)
+2. In the terminal place into product unzipped path (unzipped folder)
 3. Install the dependencies with the command `npm install`
-4. Run the project `with npm start` command
+4. Run the project with the `npm start` command
 
 ![image](https://user-images.githubusercontent.com/31322102/123580565-bae0d200-d79f-11eb-95f7-048788244332.png)
 
-5. Then when it is up and running like in the image below, visit the URL **locahost:3000** or the IP where is located, there it should be running the product generated.
+5. Then when it is up and running like in the image above, visit the URL **locahost:3000** or the IP where is running the server, which contains the application generated running. 
 
 
-# Product obtained
-This is the product including all the features of the model 
+# Product functionalities
+The product  
 
 The project in general three different pages
 
