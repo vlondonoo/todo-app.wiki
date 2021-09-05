@@ -10,14 +10,30 @@ The to-do applications can have the next features:
 
 Here there are two different tools to derivate the product.
 
-**VariaMos** 
-The todo-app project was developed with [VariaMos (an SPL tool)](https://github.com/VariaMosORG/VariaMos/wiki) and using a [FragOp approach](https://www.researchgate.net/publication/328766451_Fragment-oriented_programming_A_framework_to_design_and_implement_software_product_line_domain_components) (an approach to implement SPLs). 
+**VariaMos and fragOp** 
+
+ [VariaMos (an SPL tool)](https://github.com/VariaMosORG/VariaMos/wiki) is a modeling tool and a framework, that can be easily extended, and that allows you to define your own models
+
+[FragOp approach](https://www.researchgate.net/publication/328766451_Fragment-oriented_programming_A_framework_to_design_and_implement_software_product_line_domain_components) (an approach to implement SPLs)  is a framework to design and implement software product line domain components. 
 
 **spl-js-engine**
 
-In order to use this SPL project, we suggest you read the next pages in the next order:
+
+[spl-js-engine](https://github.com/AlexCortinas/spl-js-engine) Software Product Line JavaScript Derivation Engine
+
+In order to use this SPL project with variaMos tool, we suggest you read the next pages in the next order:
 
 1. **[Requirements](https://github.com/vlondonoo/todo-app/wiki/Requirements)**
 2. **[To‐do project set‐up](https://github.com/vlondonoo/todo-app/wiki/To%E2%80%90do-project-set%E2%80%90up)**
 3. **[Derive a to‐do application](https://github.com/vlondonoo/todo-app/wiki/Derive-a-to%E2%80%90do-application)**
 4. **[Run the derived project](https://github.com/vlondonoo/todo-app/wiki/Run-the-derived-project)**
+
+Likewise to use spl-js-engine is recommended the next order
+
+1. 
+2.
+3.
+4.
+
+
+
