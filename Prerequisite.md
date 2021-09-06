@@ -2,8 +2,8 @@ To execute and use the to-do project, you need to install spl-js-engine
 
 **Installation**
 
-### 1. Install spl-js-engine (an SPL tool), following the instruction on the next link ****[spl-js-engine](https://github.com/AlexCortinas/spl-js-engine)**** url.
-### 2. Run the calculator example to validate that it is working.
+1. Install spl-js-engine (an SPL tool), following the instruction on the next link ****[spl-js-engine](https://github.com/AlexCortinas/spl-js-engine)**** url.
+2. Run the calculator example to validate that it is working.
 
 For this case into product.json file located in C:/spl-js-engine/examples/MyCalculator/product.json is configurated by default as it is shown in the image.
 
