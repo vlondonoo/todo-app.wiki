@@ -1,5 +1,4 @@
-To execute and use the to-do project, you need to install the next tools:
- - spl-js-engine
+To execute and use the to-do project, you need to install spl-js-engine
 
 **Installation**
 
