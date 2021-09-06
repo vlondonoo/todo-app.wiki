@@ -4,12 +4,11 @@ This page allows us to run the project that has been generated and use all the f
 
 1. Locate yourself inside the spl-js-engine /examples/ToDo/output folder
 2. In the console install the packages with the command `npm install`
-3. Run the project with the command `npm start`, this is the result 
+3. Run the project with the `npm start` command
 
-![image](https://user-images.githubusercontent.com/31322102/132215877-a2cbd917-18bf-43a0-be38-437158817b23.png)
+![image](https://user-images.githubusercontent.com/31322102/123580565-bae0d200-d79f-11eb-95f7-048788244332.png)
 
-
-4. Go to **http://localhost:3000/** website and check the result of the to-do application running
+4. When it is up and running like in the image above, visit the URL **localhost:3000** or the IP where is running the server, which contains the application generated running.
 
 # Product functionalities
 The product functionalities are all the features that were selected or needed to generate this product  
