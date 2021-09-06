@@ -6,5 +6,5 @@ The result of this will be: **Product generated at output**
 
 3. Due to this, It has been created a new folder called output, and the structure should looks like this:
 
-![image](https://user-images.githubusercontent.com/31322102/132214396-672fedf8-8d6c-4840-ba72-be61b5108d0c.png)
+![image](https://user-images.githubusercontent.com/31322102/132222028-b654db67-995c-4444-93a8-07a828463b88.png)
 
