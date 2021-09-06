@@ -1,7 +1,7 @@
 In this section, we will learn how to set-up the to-do project using spl-js-engine
 
 1.  Clone the [todo-app](https://github.com/vlondonoo/todo-app) project
-2. In the product.json located in spl-js-engine/examples/ToDo/product.json modify the features array, filling with the desired variability, for this case as it is shown in the image is set the product with all features.
+2. In the product.json located in **spl-js-engine/examples/ToDo/product.json** modify the features array, filling with the desired variability, for this case as it is shown in the image is set the product with all features.
 
 
 
