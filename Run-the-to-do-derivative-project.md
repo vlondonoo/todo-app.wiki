@@ -1,0 +1,41 @@
+This page allows us to run the project that has been generated and use all the functionalities that were selected for the product
+
+# Run the product
+
+1. Locate yourself inside the spl-js-engine /examples/ToDo/output folder
+2. In the console install the packages with the command `npm install`
+3. Run the project with the command `npm start`, this is the result 
+
+![image](https://user-images.githubusercontent.com/31322102/132215877-a2cbd917-18bf-43a0-be38-437158817b23.png)
+
+
+4. Go to **http://localhost:3000/** website and check the result of the to-do application running
+
+# Product functionalities
+The product functionalities are all the features that were selected or needed to generate this product  
+
+The project in general has three different pages
+
+### 1.  Home
+Which describes what is the app
+
+![image](https://user-images.githubusercontent.com/31322102/132215984-c6ff2771-2aaf-43cc-a918-d945f9421c65.png)
+
+
+### 2.  About
+
+Shows the authors of the project
+
+![image](https://user-images.githubusercontent.com/31322102/123581231-1bbcda00-d7a1-11eb-85ad-ca9f9812a657.png)
+
+### 3. Todos
+
+Allows to create, delete redo and update the tasks
+
+![image](https://user-images.githubusercontent.com/31322102/123581382-69d1dd80-d7a1-11eb-8466-bcb07efd8e6a.png)
+
+There is the option to orderBythitle which is the ![image](https://user-images.githubusercontent.com/31322102/123581452-94239b00-d7a1-11eb-832a-fb3051ecbab2.png) button.
+
+Also, there is the option to upload the images and show them.
+
+![image](https://user-images.githubusercontent.com/31322102/123581605-e1077180-d7a1-11eb-9acd-a67c19cf5e99.png)
