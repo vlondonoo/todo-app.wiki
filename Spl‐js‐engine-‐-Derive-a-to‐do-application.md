@@ -1,6 +1,6 @@
 In this section, we will derive a specific to-do application, by using the to-do project. To do that it is needed:
 
-1. Go to the **product.json** fie, located in **spl-js-engine/examples/ToDo/product.json** and modify the features array, filling with the desired variability, for this case as it is shown in the image is set the product with all features.
+1. Go to the **product.json** fie, located in **spl-js-engine/examples/ToDo/product.json** and modify the features array, filling with the desired variability, for this case as it is shown in the image is set the product with all features: **Images** and **OrderByTitle**.
 
 
 
