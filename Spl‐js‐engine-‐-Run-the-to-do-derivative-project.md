@@ -5,7 +5,7 @@ This page allows us to run the project that has been generated and use all the f
 1. Go to  _spl-js-engine /examples/ToDo/output_ directory in the terminal and run `npm install` to install the packages.
 2. Run the project with the `npm start` command.
 
-![image](https://user-images.githubusercontent.com/31322102/123580565-bae0d200-d79f-11eb-95f7-048788244332.png).
+![image](https://user-images.githubusercontent.com/31322102/123580565-bae0d200-d79f-11eb-95f7-048788244332.png)
 
 4. When it is up and running like in the image above, visit the URL **localhost:3000** or the IP where is running the server, which contains the application generated running.
 
