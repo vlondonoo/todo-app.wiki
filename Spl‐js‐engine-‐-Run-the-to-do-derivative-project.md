@@ -2,16 +2,16 @@ This page allows us to run the project that has been generated and use all the f
 
 # Run the product
 
-1. Locate yourself inside the _spl-js-engine /examples/ToDo/output_ folder
-2. In the terminal the command `npm install` to install the packages
-3. Run the project with the `npm start` command
+1. Locate yourself inside the _spl-js-engine /examples/ToDo/output_ folder.
+2. In the terminal the command `npm install` to install the packages.
+3. Run the project with the `npm start` command.
 
-![image](https://user-images.githubusercontent.com/31322102/123580565-bae0d200-d79f-11eb-95f7-048788244332.png)
+![image](https://user-images.githubusercontent.com/31322102/123580565-bae0d200-d79f-11eb-95f7-048788244332.png).
 
 4. When it is up and running like in the image above, visit the URL **localhost:3000** or the IP where is running the server, which contains the application generated running.
 
 # Product functionalities
-The product functionalities are all the features that were selected or needed to generate this product  
+The product functionalities are all the features that were selected or needed to generate this product.  
 
 The project in general has three different pages
 
@@ -29,7 +29,7 @@ Shows the authors of the project
 
 ### 3. Todos
 
-Allows to create, delete redo and update the tasks
+Allows to create, delete redo and update the tasks.
 
 ![image](https://user-images.githubusercontent.com/31322102/123581382-69d1dd80-d7a1-11eb-8466-bcb07efd8e6a.png)
 
