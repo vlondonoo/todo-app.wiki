@@ -30,9 +30,9 @@ In order to use this SPL project with variaMos tool, we suggest you read the nex
 
 Likewise to use spl-js-engine is recommended the next order
 
-1. **[Requirements](https://github.com/vlondonoo/todo-app/wiki/Prerequisite)**
-2. **[To‐do project set‐up](https://github.com/vlondonoo/todo-app/wiki/To-do-project-configuration)**
-3. **[Derive a to‐do application](https://github.com/vlondonoo/todo-app/wiki/Derive-a-to%E2%80%90do-application-with-spl-js-engine)**
-4. **[Run the derived project](https://github.com/vlondonoo/todo-app/wiki/Run-the-to-do-derivative-project)**
+1. **[Spl-js-engine - Requirements](https://github.com/vlondonoo/todo-app/wiki/Spl%E2%80%90js%E2%80%90engine-%E2%80%90-Requirements)**
+2. **[Spl-js-engine - To‐do project set‐up](https://github.com/vlondonoo/todo-app/wiki/Spl%E2%80%90js%E2%80%90engine-%E2%80%90-To%E2%80%90do-project-set%E2%80%90up)**
+3. **[Spl-js-engine - Derive a to‐do application](https://github.com/vlondonoo/todo-app/wiki/Spl%E2%80%90js%E2%80%90engine-%E2%80%90-Derive-a-to%E2%80%90do-application)**
+4. **[Spl-js-engine - Run the derived project](https://github.com/vlondonoo/todo-app/wiki/Spl%E2%80%90js%E2%80%90engine-%E2%80%90-Run-the-to-do-derivative-project)**
 
 
