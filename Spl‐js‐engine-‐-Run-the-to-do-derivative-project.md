@@ -2,9 +2,8 @@ This page allows us to run the project that has been generated and use all the f
 
 # Run the product
 
-1. Locate yourself inside the _spl-js-engine /examples/ToDo/output_ folder.
-2. In the terminal the command `npm install` to install the packages.
-3. Run the project with the `npm start` command.
+1. Go to  _spl-js-engine /examples/ToDo/output_ directory in the terminal and run `npm install` to install the packages.
+2. Run the project with the `npm start` command.
 
 ![image](https://user-images.githubusercontent.com/31322102/123580565-bae0d200-d79f-11eb-95f7-048788244332.png).
 
