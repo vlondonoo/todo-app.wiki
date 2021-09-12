@@ -1,6 +1,6 @@
-In this section, we will derive a specific to-do application, by using the to-do project. To do that it is needed:
+In this section, we will derive a specific to-do application by using the _to-do_ project, and for that, it is necessary:
 
-1. Go to the _product.json_ fie, located in _spl-js-engine/examples/ToDo/product.json_ , and modify the features array, filling with the desired variability, for this case as it is shown in the image is set the product with all features: **Images** and **OrderByTitle**.
+1. Go to the _product.json_ fie, located in _spl-js-engine/examples/ToDo/product.json_ , and modify the features array, filling with the desired variability; for this case, as shown in the picture is set the product with all features:  **Images** and **OrderByTitle**.
 
 
 
@@ -8,7 +8,7 @@ In this section, we will derive a specific to-do application, by using the to-do
 
 2. Go to _spl-js-engine /examples/ToDo_ folder
 3. In the terminal run the command `spl-js-engine --featureModel model.json \ --product product.json \ --config config.json \ --extra extra.js \ --code code \ --output output` to generate the to-do application.
-The result in the terminal will be: **Product generated at output**,  which means a new folder called output was generated and the structure looks like this:
+The result in the terminal will be: **Product generated at output**,  which means a new folder called output was generated, and the structure looks like this:
 
 ![image](https://user-images.githubusercontent.com/31322102/132222028-b654db67-995c-4444-93a8-07a828463b88.png)
 
