@@ -1,4 +1,4 @@
-This page allows us to run the project that has been generated and use all the functionalities that were selected for the product
+This page allows us to run the project that has been generated and use all the functionalities that were selected for the product.
 
 # Run the product
 
