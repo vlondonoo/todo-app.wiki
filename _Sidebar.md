@@ -3,7 +3,7 @@
 ### FragOP - Todo-app
 
 * **[FragOp - Requirements](https://github.com/vlondonoo/todo-app/wiki/FragOP-%E2%80%90-Requirements)**
-* **[FragOp - To‐do project set‐up](https://github.com/vlondonoo/todo-app/wiki/FragOp-%E2%80%90-To-do-project-configuration)**
+* **[FragOp - To‐do project set‐up](https://github.com/vlondonoo/todo-app/wiki/FragOp-%E2%80%90-To%E2%80%90do-project-set%E2%80%90up)**
 * **[FragOp - Derive a to‐do application](https://github.com/vlondonoo/todo-app/wiki/FragOp-%E2%80%90-Derive-a-to%E2%80%90do-application)**
 * **[FragOp - Run the derived project](https://github.com/vlondonoo/todo-app/wiki/FragOp-%E2%80%90-Run-the-derived-project)**
 
