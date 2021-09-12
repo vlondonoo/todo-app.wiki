@@ -9,10 +9,10 @@
 
 ### Spl-js-engine - Todo-app
 
-* **[Requirements](https://github.com/vlondonoo/todo-app/wiki/Prerequisite)**
-* **[To‐do project set‐up](https://github.com/vlondonoo/todo-app/wiki/To-do-project-configuration)**
-* **[Derive a to‐do application](https://github.com/vlondonoo/todo-app/wiki/Derive-a-to%E2%80%90do-application-with-spl-js-engine)**
-* **[Run the derived project](https://github.com/vlondonoo/todo-app/wiki/Run-the-to-do-derivative-project)**
+* **[Spl-js-engine - Requirements](https://github.com/vlondonoo/todo-app/wiki/Spl%E2%80%90js%E2%80%90engine-%E2%80%90-Requirements)**
+* **[Spl-js-engine - To‐do project set‐up](https://github.com/vlondonoo/todo-app/wiki/To-do-project-configuration)**
+* **[Spl-js-engine - Derive a to‐do application](https://github.com/vlondonoo/todo-app/wiki/Derive-a-to%E2%80%90do-application-with-spl-js-engine)**
+* **[Spl-js-engine - Run the derived project](https://github.com/vlondonoo/todo-app/wiki/Run-the-to-do-derivative-project)**
 ### Others
 
 * **[Credits](https://github.com/vlondonoo/todo-app/wiki/Credits)**
