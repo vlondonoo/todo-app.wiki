@@ -25,7 +25,7 @@ The next items are available in the _derivation_ menu, some of them will allow u
 2. Go to _Derivation_ grey menu.
 3. Select the _Clean comments_ option.
 4. In the empty field, you should write the name of a file that is needed be cleaned (to delete some comments that VariaMos and FragOP include in the product derivation process). In this case, you should type _package.json_ because this type of file doesn't allow comments. And if you keep those comments, the application won't execute and run.
-5. Confirm the action
+5. Confirm the action.
 
 ![product2](https://user-images.githubusercontent.com/31322102/124483053-8a84cf00-dd6f-11eb-8ed4-5cf40832e48d.gif)
 
@@ -40,7 +40,7 @@ The next items are available in the _derivation_ menu, some of them will allow u
 ![custom](https://user-images.githubusercontent.com/31322102/126466543-1d7cd8a8-1aab-4f61-a3d9-1e1745fbb383.gif)
 
 # Obtain the derived product
-This item is going to download the executed product to work on
+This item is going to download the executed product to work on.
 
 1. Go to the _ComponentModel_ tab.
 2. Go to _Derivation_ grey menu.
