@@ -3,7 +3,7 @@ This page allows us to run the project that has been generated and use all the f
 To Start is needed  install the next tools to run the project.
 
 ### 1. Visual Studio Code or another preference text editor
-Download and install Visual Studio Code -  _Select your current O.S_ : (info [here](https://code.visualstudio.com/download.)) 
+Download and install Visual Studio Code -  _Select your current O.S_ : (info [here](https://code.visualstudio.com/download.)). 
 
 ### 2. npm
 Install npm following the instructions from the official npm website (info [here](https://docs.npmjs.com/downloading-and-installing-node-js-and-npm)).
