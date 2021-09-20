@@ -4,7 +4,7 @@
 
 The to-do applications can have the following features:
   * Create and delete tasks.
-  * Sort tasks by name
+  * Sort tasks by name.
   * Create tasks with images.
   * Check and uncheck completed tasks.
 
@@ -12,7 +12,7 @@ Here there are two different tools to derivate the product.
 
 **VariaMos and FragOp** 
 
- * [VariaMos (an SPL tool)](https://github.com/VariaMosORG/VariaMos/wiki) is a modeling tool and a framework that can be easily extended, and that allows you to define your models
+ * [VariaMos (an SPL tool)](https://github.com/VariaMosORG/VariaMos/wiki) is a modeling tool and a framework that can be easily extended, and that allows you to define your models.
 
 * [FragOp approach](https://www.researchgate.net/publication/328766451_Fragment-oriented_programming_A_framework_to_design_and_implement_software_product_line_domain_components) (an approach to implement SPLs)  is a framework to design and implement software product line domain components. 
 
@@ -28,7 +28,7 @@ In order to derivate this TO-Do project with variaMos tool, we suggest you read 
 [spl-js-engine](https://github.com/AlexCortinas/spl-js-engine) Software Product Line JavaScript Derivation Engine.
 
 
-Likewise to use spl-js-engine is recommended the next order
+Likewise to use spl-js-engine is recommended the next order:
 
 1. **[Spl-js-engine - Requirements](https://github.com/vlondonoo/todo-app/wiki/Spl%E2%80%90js%E2%80%90engine-%E2%80%90-Requirements)**
 2. **[Spl-js-engine - To‐do project set‐up](https://github.com/vlondonoo/todo-app/wiki/Spl%E2%80%90js%E2%80%90engine-%E2%80%90-To%E2%80%90do-project-set%E2%80%90up)**
