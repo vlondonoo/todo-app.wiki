@@ -12,17 +12,17 @@ This page allows us to run the project that has been generated and use all the f
 # Product functionalities
 The product functionalities are all the features that were selected or needed to generate this product.  
 
-The project in general has three different pages
+The project in general has three different pages.
 
 ### 1.  Home
-Which describes what is the app
+Which describes what is the app.
 
 ![image](https://user-images.githubusercontent.com/31322102/132215984-c6ff2771-2aaf-43cc-a918-d945f9421c65.png)
 
 
 ### 2.  About
 
-Shows the authors of the project
+Shows the authors of the project.
 
 ![image](https://user-images.githubusercontent.com/31322102/123581231-1bbcda00-d7a1-11eb-85ad-ca9f9812a657.png)
 
