@@ -18,7 +18,8 @@ Here there are two different tools to derivate the todo-app product.
 
 FragOp framework together with the VariaMos tool help to generate or derivate a product with the desired features.
 
-In order to derivate this TO-Do project with variaMos tool, we suggest you read the next pages in the next order:
+In order to derivate this TO-Do project with variaMos tool and FragOp framework, we suggest you read the next pages in the next order:
+
   1. **[FragOp - Requirements](https://github.com/vlondonoo/todo-app/wiki/FragOP-%E2%80%90-Requirements)**
   2.  **[FragOp - To‐do project set‐up](https://github.com/vlondonoo/todo-app/wiki/FragOp-%E2%80%90-To%E2%80%90do-project-set%E2%80%90up)**
 3. **[FragOp - Derive a to‐do application](https://github.com/vlondonoo/todo-app/wiki/FragOp-%E2%80%90-Derive-a-to%E2%80%90do-application)**
