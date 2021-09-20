@@ -16,20 +16,23 @@ Install MySQL following the instructions on the official website - _Select your 
 1. Unzip the downloaded product folder that was generated in the last section [Derivate a to-do application](https://github.com/vlondonoo/todo-app/wiki/Derive-a-to%E2%80%90do-application)
 2. In the terminal place into product unzipped path (unzipped folder)
 3. Install the dependencies with the command `npm install`
-4. Run the project with the `npm start` command
-
-![image](https://user-images.githubusercontent.com/31322102/123580565-bae0d200-d79f-11eb-95f7-048788244332.png)
-
-5. When it is up and running like in the image above, visit the URL **localhost:3000** or the IP where is running the server, which contains the application generated running.
-
-6. Create the database
+4. Create the database
 To be created can go to official documentation or visiting this page [mysql-create-database](https://www.mysqltutorial.org/mysql-create-database/).
 
-7. After creating the database, configure the constants.js file from the root of the project (placed in component_derived/constants.js) with the credentials and the database_name. For this case, the database name was created with the name **todo_express** as we see in the image below
+5. After creating the database, configure the constants.js file from the root of the project (placed in component_derived/constants.js) with the credentials and the database_name. For this case, the database name was created with the name **todo_express** as we see in the image below
 
 ![image](https://user-images.githubusercontent.com/31322102/128613500-ac3474e6-1bd1-490c-876b-3101cfdc8dfd.png)
 
-8. Save the configuration.
+
+
+6. Save the configuration.
+7. Run the project with the `npm start` command
+
+
+
+![image](https://user-images.githubusercontent.com/31322102/123580565-bae0d200-d79f-11eb-95f7-048788244332.png)
+
+8. When it is up and running like in the image above, visit the URL **localhost:3000** or the IP where is running the server, which contains the application generated running.
 
 
 # Product functionalities
