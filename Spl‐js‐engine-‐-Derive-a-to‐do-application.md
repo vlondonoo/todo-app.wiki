@@ -1,9 +1,8 @@
 In this section, we will derive a specific to-do application by using the _to-do_ project, and for that, it is necessary:
 
-1. Go to _todo-app\spl-js-engine_ then run `npm i` command to install the packages for the project
+1. Go to _todo-app\spl-js-engine_, then run `npm i` command to install the packages for the project
 
 2. Go to the _product.json_ file, located in _spl-js-engine/ToDo/product.json_ , and modify the features array, filling with the desired variability; for this case, as shown in the picture is set the product with all features:  **Images** and **OrderByTitle**.
-
 
 ![image](https://user-images.githubusercontent.com/31322102/132140497-5a1bd9cd-6b0d-4c0f-a441-c3f38de5af54.png)
 
