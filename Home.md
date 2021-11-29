@@ -1,6 +1,6 @@
 # Welcome to todo-app
 
-* **todo-app**: is a [Software Product Line (SPL)](https://en.wikipedia.org/wiki/Software_product_line) project. This project allows to derivate different to-do web applications, depending on a custom configuration.
+**todo-app**: is a [Software Product Line (SPL)](https://en.wikipedia.org/wiki/Software_product_line) project. This project allows to derivate different to-do web applications, depending on a custom configuration.
 
 The to-do applications can have the following features:
   * Create and delete tasks.
