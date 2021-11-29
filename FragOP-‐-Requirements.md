@@ -6,7 +6,7 @@ To execute and use the to-do project, you need to install the next tools:
 # Installation
 
 ### 1. VariaMos
-Install VariaMos (an SPL tool), following the instruction on the next link [VariaMos](https://github.com/VariaMosORG/VariaMos/wiki/Users-%E2%80%90-VariaMos-installation) url.
+Install VariaMos (an SPL tool), following the instruction on the following link [VariaMos](https://github.com/VariaMosORG/VariaMos/wiki/Users-%E2%80%90-VariaMos-installation).
 
 After the installation, run the VariaMos and it should look like this:
 
