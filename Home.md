@@ -30,7 +30,7 @@ In order to derivate this TO-Do project with variaMos tool and FragOp framework,
 [spl-js-engine](https://github.com/AlexCortinas/spl-js-engine) Software Product Line JavaScript Derivation Engine.
 
 
-Likewise to use spl-js-engine is recommended the next order:
+To use spl-js-engine the following order is recommended:
 1. **[Spl-js-engine - Install packages and derive a to‐do application](https://github.com/vlondonoo/todo-app/wiki/Spl%E2%80%90js%E2%80%90engine-%E2%80%90-Install-packages-and-derive-a-to%E2%80%90do-application)**
 2. **[Spl-js-engine - Run the derived project](https://github.com/vlondonoo/todo-app/wiki/Spl%E2%80%90js%E2%80%90engine-%E2%80%90-Run-the-to-do-derivative-project)**
 
