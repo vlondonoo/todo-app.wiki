@@ -6,9 +6,11 @@ To execute and use the to-do project, you need to install the next tools:
 # Installation
 
 ### 1. VariaMos
-Install VariaMos (an SPL tool), following the instruction on the following link [VariaMos](https://github.com/VariaMosORG/VariaMos/wiki/Users-%E2%80%90-VariaMos-installation).
+To install VariaMos (an SPL tool) with docker you should run the command `sudo docker run -d -p 80:80 --name variamos-front danielgara/variamos` in the terminal.
 
-After the installation, run the VariaMos and it should look like this:
+**Note:** There is a way to install variamos without docker following this link [VariaMos](https://github.com/VariaMosORG/VariaMos/wiki/Developers-%E2%80%90-VariaMos-installation).
+
+After the installation, navigate to localhost:80 in the browser and it should look like this:
 
 ![image](https://user-images.githubusercontent.com/31322102/125554159-08ffa12f-bd86-4ceb-8217-7437fa4164b8.png)
 
