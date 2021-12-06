@@ -1,5 +1,16 @@
 This page allows us to run the project that has been generated and use all the functionalities that were selected for the product.
 
+To Start is needed install the next tools to run the project.
+
+### 1. Visual Studio Code or another preference text editor
+Download and install Visual Studio Code -  _Select your current O.S_ : (info [here](https://code.visualstudio.com/download.)). 
+
+### 2. npm
+Install npm following the instructions from the official npm website (info [here](https://docs.npmjs.com/downloading-and-installing-node-js-and-npm)).
+
+### 3. MySQL
+Install MySQL following the instructions on the official website - _Select your current O.S_ ( info [here](https://dev.mysql.com/doc/mysql-installation-excerpt/5.7/en/)).
+
 # Run the product
 
 1. Go to  _spl-js-engine/ToDo/output_ directory in the terminal and run `npm install` to install the packages.
