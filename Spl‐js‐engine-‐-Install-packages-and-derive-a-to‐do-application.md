@@ -13,4 +13,5 @@ In this section, we will derive a specific to-do application by using the _to-do
 4. In the terminal run the command `spl-js-engine --featureModel model.json \ --product product.json \ --config config.json \ --extra extra.js \ --code code \ --output output` to generate the to-do application.
 
 The result in the terminal will be: **Product generated at output**,  which means a new folder called output was generated, and the structure looks like this:
+
 ![image](https://user-images.githubusercontent.com/31322102/142780159-80aeb005-e11e-4603-9ece-7ee94610c7a5.png)
