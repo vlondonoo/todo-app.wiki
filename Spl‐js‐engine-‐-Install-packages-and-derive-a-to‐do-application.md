@@ -1,6 +1,6 @@
 In this section, we will derive a specific to-do application by using the _to-do_ project, and for that, it is necessary:
 
-1. Download todo-app project [here](https://github.com/vlondonoo/todo-app) or clone the repository with the command  `git@github.com:vlondonoo/todo-app.git` in the terminal.
+1. Download todo-app project [here](https://github.com/vlondonoo/todo-app) or clone the repository with the command  `git clone git@github.com:vlondonoo/todo-app.git` in the terminal.
 
 ![image](https://user-images.githubusercontent.com/31322102/144907242-5d0655c9-5c75-49dc-bde6-468b4fc53219.png) 
 
