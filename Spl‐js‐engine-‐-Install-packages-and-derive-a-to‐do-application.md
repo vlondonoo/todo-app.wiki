@@ -10,7 +10,7 @@ In this section, we will derive a specific to-do application by using the _to-do
 
 ![image](https://user-images.githubusercontent.com/31322102/132140497-5a1bd9cd-6b0d-4c0f-a441-c3f38de5af54.png)
 
-4. _Go to todo-app/spl-js-engine/ToDo_ and in the terminal run the command `spl-js-engine --featureModel model.json \ --product product.json \ --config config.json \ --extra extra.js \ --code code \ --output output` to generate the to-do application.
+4. verify that your node version is > v16.14.2 and _Go to todo-app/spl-js-engine/ToDo_ and in the terminal run the command `spl-js-engine --featureModel model.json \ --product product.json \ --config config.json \ --extra extra.js \ --code code \ --output output` to generate the to-do application.
 
 The result in the terminal will be: **Product generated at output**,  which means a new folder called output was generated, and the structure looks like this:
 
